@@ -16,3 +16,5 @@ do
 
 	echo "File: $file" >> fileLog.txt
 done
+
+echo "New colors added"
